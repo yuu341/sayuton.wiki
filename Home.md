@@ -31,7 +31,9 @@
 ![image](https://user-images.githubusercontent.com/369315/45463447-28cec280-b747-11e8-93a3-d5f78383759d.png)
 
 
-
 ### 4. CircleCI (https://circleci.com) にアカウントを作成
+1. Sign Upをクリック
+2. Sign Up with GitHub をクリック
+3. Authorize CircleCIの画面の内容で問題なければ Authorize circleciをクリックする
 
 ### 5. テスト類が通ったら Arukas で yuu341/sayuton のイメージを起動するシナリオを登録
