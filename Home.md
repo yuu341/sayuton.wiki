@@ -27,6 +27,9 @@
 5. Build Settings を開き、以下のように設定を変更し、Save Changesをクリックする
 ![image](https://user-images.githubusercontent.com/369315/45463375-d68da180-b746-11e8-9066-2850a2a3de11.png)
 6. それぞれ↑のTriggerをクリックする。(一発目はアクションしないので)
+7. Build Detailsを開いて以下のようになっていることを確認する。(あとは寝て待つ)
+![image](https://user-images.githubusercontent.com/369315/45463447-28cec280-b747-11e8-93a3-d5f78383759d.png)
+
 
 
 ### 4. CircleCI (https://circleci.com) にアカウントを作成
