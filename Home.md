@@ -18,8 +18,16 @@
 4. 確認メールが来るので、"Confirm your email"をクリックする
 5. 前述で設定した内容でログインする
 
-
 ### 3. Dockerhub に yuu341/sayuton のリポジトリを登録して、Dockerfile が自動ビルドされるようにする
+1. 右上のメニューの「Create ▼」をクリックし、「Create Automated Build」を選択する
+2. 「Create Auto-build Github」をクリックする
+3. 画面左側の「Users/Organizations」から yuu341 を選択し、右側のリポジトリ一覧から sayuton を選択する
+4. Short Description にテキトーな値を入力する
+![image](https://user-images.githubusercontent.com/369315/45463285-7860be80-b746-11e8-9a55-0eced8b1ba87.png)
+5. Build Settings を開き、以下のように設定を変更し、Save Changesをクリックする
+![image](https://user-images.githubusercontent.com/369315/45463375-d68da180-b746-11e8-9066-2850a2a3de11.png)
+6. それぞれ↑のTriggerをクリックする。(一発目はアクションしないので)
+
 
 ### 4. CircleCI (https://circleci.com) にアカウントを作成
 
